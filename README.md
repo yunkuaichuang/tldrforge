@@ -30,7 +30,7 @@ Caveats: pilot area only; winter data missing
 No dependencies. Python 3.9+ and your own API key (any OpenAI-compatible endpoint).
 
 ```bash
-git clone https://github.com/molyaigc/tldrforge.git
+git clone https://github.com/yunkuaichuang/tldrforge.git
 ```
 
 ```bash
@@ -76,12 +76,12 @@ Full write-up: [docs/method.md](docs/method.md). Templates: [prompts/](prompts/)
 
 ## More creator tools
 
-- [titleforge](https://github.com/molyaigc/titleforge) — angle-first headline generator
-- [de-ai-tone](https://github.com/molyaigc/de-ai-tone) — rewrite AI drafts into natural human voice
-- [benchmark-teardown](https://github.com/molyaigc/benchmark-teardown) — teardown viral posts into reusable structure
-- [outlineforge](https://github.com/molyaigc/outlineforge) — Structure-first outline builder for creators and writers.
-- [hashtagforge](https://github.com/molyaigc/hashtagforge) — Title + hashtag sets matched to platform, not keyword stuffing.
-- [topicsieve](https://github.com/molyaigc/topicsieve) — Score a pile of topic ideas down to the few worth writing.
+- [titleforge](https://github.com/yunkuaichuang/titleforge) — angle-first headline generator
+- [de-ai-tone](https://github.com/yunkuaichuang/de-ai-tone) — rewrite AI drafts into natural human voice
+- [benchmark-teardown](https://github.com/yunkuaichuang/benchmark-teardown) — teardown viral posts into reusable structure
+- [outlineforge](https://github.com/yunkuaichuang/outlineforge) — Structure-first outline builder for creators and writers.
+- [hashtagforge](https://github.com/yunkuaichuang/hashtagforge) — Title + hashtag sets matched to platform, not keyword stuffing.
+- [topicsieve](https://github.com/yunkuaichuang/topicsieve) — Score a pile of topic ideas down to the few worth writing.
 
 ## Hosted version
 
